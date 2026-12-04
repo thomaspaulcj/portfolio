@@ -27,7 +27,8 @@
 
 - `main`: orange redesign (hero sculpture, project gallery + dialog) live on www.thomaspaulcj.work; apex redirects with a 308.
 - `new-design`: cobalt design with WebGL backdrop, PriceSenz "Now" section, six-project index, IEEE publication; tests, lint and build pass; checked at desktop and 390px widths.
-- LinkedIn (5 Dec): About rewritten around the PriceSenz role and a description added to the role; previous About saved outside the repo in `cj/linkedin/about-previous.txt`.
+- LinkedIn (5 Dec): About rewritten around the PriceSenz role, a description added to the role, and the banner replaced with one rendered from the `new-design` light field; the previous About and banner are saved outside the repo in `cj/linkedin/`.
+- Vercel builds `new-design` as a preview at `portfolio-git-new-design-cj-4944.vercel.app` (behind Vercel login).
 
 ## Open Questions / What's Next
 
