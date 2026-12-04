@@ -14,15 +14,14 @@
 - Vercel project still had the "Other" framework preset from the static site; switched to Next.js in project settings (and `vercel.json` sets `framework: nextjs`).
 - The Porkbun `*` wildcard record (pointing to Netlify) was removed during the DNS switch; other subdomains no longer resolve.
 - EchoBI chart illustration overlapped its tagline on mobile; moved it lower under the 760px breakpoint.
+- [x] Redesign pushed as `f7bb535`; Vercel built it from `main` in about a minute and the commit status on GitHub reports success.
 
 ## Current State (Sat Dec 2026)
 
-- Redesign (hero sculpture, project gallery + dialog, about, recognition, contact): done locally, lint and build pass, checked at desktop and 390px widths.
-- Not yet committed or pushed, so production still serves the first Next.js version.
+- Redesign (hero sculpture, project gallery + dialog, about, recognition, contact): live on www.thomaspaulcj.work; apex redirects with a 308.
 
 ## Open Questions / What's Next
 
-- [ ] Commit and push the redesign to `main` to deploy.
 - [ ] `public/portrait.jpg` and root `main.jpg` are now unused.
 - [ ] Google Fonts loaded via CSS `@import`; consider `next/font` for performance.
 - [ ] No test setup exists; adding one needs a dependency decision.
