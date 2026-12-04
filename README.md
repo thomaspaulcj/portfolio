@@ -16,9 +16,11 @@ Open the local address printed by Next.js. Run `npm run build` for a production 
 ## Content
 
 - `src/app/page.js`: portfolio sections and links
+- `src/app/project-gallery.js`: project cards, filters, and project dialog
+- `src/app/sculpture.js`: interactive canvas sculpture in the hero
 - `src/app/globals.css`: layout, colors, responsive styles, and motion
-- `src/app/layout.js`: page title and description
-- `public/portrait.jpg`: portrait
+- `src/app/layout.js`: page title, description, and Open Graph metadata
+- `public/profile.png`: portrait
 
 ## Deployment
 
