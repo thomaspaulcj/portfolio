@@ -1,17 +1,22 @@
+import { Bricolage_Grotesque, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+
+const display = Bricolage_Grotesque({ subsets: ["latin"], axes: ["wdth"], variable: "--font-display", display: "swap" });
+const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: "italic", variable: "--font-serif", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
 export const metadata = {
   metadataBase: new URL("https://www.thomaspaulcj.work"),
-  title: "Thomas Paul CJ — Software Engineer & Creative Explorer",
-  description: "Software engineer at PriceSenz, building web experiences and applied AI. Explore selected projects by Thomas Paul CJ, based in Kerala, India.",
+  title: "Thomas Paul CJ — Full Stack Developer",
+  description: "Full stack developer and Software Engineer at PriceSenz in Kochi, India. I build web products end to end with React, Next.js, Node.js and PostgreSQL, and bring in AI where it helps.",
   openGraph: {
-    title: "Thomas Paul CJ — Curiosity, in code.",
-    description: "Web engineering, applied AI, and a few interesting experiments.",
+    title: "Thomas Paul CJ — Full Stack Developer",
+    description: "Web products built end to end, with applied AI where it helps.",
     url: "https://www.thomaspaulcj.work",
     type: "website",
   },
 };
 
 export default function RootLayout({ children }) {
-  return <html lang="en"><body>{children}</body></html>;
+  return <html lang="en" className={`${display.variable} ${serif.variable} ${mono.variable}`}><body>{children}</body></html>;
 }

@@ -15,12 +15,18 @@ Open the local address printed by Next.js. Run `npm run build` for a production 
 
 ## Content
 
-- `src/app/page.js`: portfolio sections and links
-- `src/app/project-gallery.js`: project cards, filters, and project dialog
-- `src/app/sculpture.js`: interactive canvas sculpture in the hero
+- `src/app/page.js`: page sections, current role, recognition, and links
+- `src/lib/projects.mjs`: project list shown in the work section
+- `src/app/work-index.js`: project accordion and the hover preview
+- `src/app/figures.js`: blueprint drawings for each project
+- `src/app/backdrop.js`: WebGL light field behind the page
+- `src/app/hero-title.js`: hero title that reacts to the pointer
+- `src/app/local-time.js`: Kochi clock
 - `src/app/globals.css`: layout, colors, responsive styles, and motion
-- `src/app/layout.js`: page title, description, and Open Graph metadata
+- `src/app/layout.js`: fonts, page title, description, and Open Graph metadata
 - `public/profile.png`: portrait
+
+Run `npm test` for the unit tests in `tests/` (Node's built-in test runner, no extra packages).
 
 ## Deployment
 
