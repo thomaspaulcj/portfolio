@@ -1,48 +1,29 @@
-****
-**Portfolio Website - HTML & CSS**
+# Thomas Paul CJ — Portfolio
 
-Welcome to my Portfolio Website project! This repository contains the code for a personal portfolio website designed using HTML and CSS. The project was developed in Visual Studio Code and serves as a showcase for web design skills and creative projects.
+Personal portfolio built with Next.js App Router and React, deployed on Vercel at https://www.thomaspaulcj.work.
 
-**Features**
+## Local development
 
-Responsive Design: The website adapts to various screen sizes, ensuring a smooth experience on both desktop and mobile devices.
-Clean Layout: A modern, minimalistic design that highlights your work and skills effectively.
-Custom Styling: Utilizes CSS for bespoke styles, transitions, and animations to enhance user experience.
-HTML Structure: Well-organized HTML5 code for easy readability and maintenance.
-****
-**Installation**
-1. Clone the Repository:
-   
-          git clone https://github.com/yourusername/portfolio-website.git
-3. Navigate to the Project Directory:
-   
-          cd portfolio-website
-5. Open the Project in VS Code:
-   
-          code .
+Use Node.js 22 or newer.
 
-**Preview:** 
-        Open index.html in your preferred web browser to view the site.
+```sh
+npm ci
+npm run dev
+```
 
-****
-**Usage**
+Open the local address printed by Next.js. Run `npm run build` for a production check, `npm start` to serve the production build, and `npm run lint` for ESLint.
 
-Modify index.html to update content, such as your name, bio, project descriptions, and contact information.
+## Content
 
-Edit styles.css to change the appearance, including colors, fonts, and layout.   
+- `src/app/page.js`: portfolio sections and links
+- `src/app/globals.css`: layout, colors, responsive styles, and motion
+- `src/app/layout.js`: page title and description
+- `public/portrait.jpg`: portrait
 
-Replace main.jpg with your Profile image.
+## Deployment
 
-****
-**Contributing**
+Connect this repository to the existing Vercel `portfolio` project, with `main` as its production branch and the repository root as its Root Directory. `vercel.json` selects the Next.js framework, installs the lockfile dependencies with `npm ci`, and runs the production build. The Next.js default output is used.
 
-Feel free to fork this repository and make improvements or suggest changes. If you have any questions or issues, open an issue or submit a pull request.
+Keep the existing custom domains attached to that Vercel project. No further DNS changes are needed when publishing source updates. Commits pushed to the connected production branch trigger deployment.
 
-
-**License**
-
-This project is licensed under the MIT License. See the LICENSE file for more details.
-
-**Acknowledgements**
-
-Special thanks to OpenAI for providing the tools and resources that helped with the development of this project.
+The old HTML/CSS version remains recoverable through Git history.
