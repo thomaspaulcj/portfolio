@@ -8,7 +8,7 @@
 | Dec 2026 | Host on Vercel instead of Netlify | Native Next.js support; Porkbun DNS points root A to `216.198.79.1` and `www` CNAME to Vercel |
 | Dec 2026 | `www.thomaspaulcj.work` is primary; apex redirects to it | Set in Vercel Domains |
 | Dec 2026 | Project art is CSS/SVG illustrations, not screenshots | No real product screenshots available yet |
-| Dec 2026 | `new-design` branch holds a second design ("full stack developer", cobalt light field); `main` keeps the orange design | Thomas wants to switch between the two before choosing |
+| Dec 2026 | Combined immersive backdrop, warm editorial typography, canvas sculpture and project dialogs; native light/dark switch | Thomas asked to combine both designs and support both themes |
 | Dec 2026 | `new-design` uses raw WebGL, CSS scroll-driven animations and native `<details>`, with no animation libraries | Workspace rule: no new dependencies without approval |
 | Dec 2026 | Fonts load through `next/font/google` on `new-design` (Bricolage Grotesque, Instrument Serif, JetBrains Mono) | Replaces the render-blocking CSS `@import` |
 | Dec 2026 | Unit tests run on Node's built-in runner (`npm test`); pure logic lives in `src/lib/*.mjs` | Gives test coverage without adding a test framework |
@@ -25,19 +25,18 @@
 
 ## Current State (Sat Dec 2026)
 
-- `main`: orange redesign (hero sculpture, project gallery + dialog) live on www.thomaspaulcj.work; apex redirects with a 308.
-- `new-design`: cobalt design with WebGL backdrop, PriceSenz "Now" section, six-project index, IEEE publication; tests, lint and build pass; checked at desktop and 390px widths.
+- `main` and `new-design`: combined portfolio with animated WebGL backdrop in dark mode, warm light mode, three-shape canvas sculpture, four featured project dialogs and two archive projects. Includes Software Engineer I at PriceSenz, biography, IEEE publication and recognition. Published to the connected production branch at Thomas's request on 5 Dec; verify the Vercel deployment for the latest commit.
+- Theme switch follows system preference until the visitor chooses a mode, persists the choice, and initializes before paint. Both modes checked on desktop; mobile checked at 390px with no horizontal overflow. Project selection, Escape dismissal, archive expansion and saved theme after reload verified; no browser console errors. Build, lint and 10 tests pass. No dependencies added.
 - LinkedIn (5 Dec): About rewritten around the PriceSenz role, a description added to the role, and the banner replaced with one rendered from the `new-design` light field; the previous About and banner are saved outside the repo in `cj/linkedin/`.
 - Vercel builds `new-design` as a preview at `portfolio-git-new-design-cj-4944.vercel.app` (behind Vercel login).
 - 5 Dec: added a gallery/index switch to `new-design`, with six direct project selectors, animated blueprint panels and previous/next controls. Overlaid, inactive/inert stories reserve a stable panel height. Verified all six selections, keyboard wrapping, index expansion, repository targets and 390px layout; lint, 10 tests and production build pass. Local production preview restored at `http://localhost:3100` (bound to `127.0.0.1`).
 
 ## Open Questions / What's Next
 
-- [ ] Decide which design goes to production; merge `new-design` into `main` to switch.
-- [ ] GitHub profile README still links the old Netlify portfolio and two dead demo URLs.
+- [x] Combined design promoted from `new-design` to the Vercel production branch at Thomas's request.
+- [x] GitHub profile redesigned separately in `cj/github-profile`; current links use the custom domain and project repositories.
 - [ ] Link the IEEE Xplore paper once the direct URL is known (the lnkd.in short link cannot be resolved outside LinkedIn).
 
 - [ ] `public/portrait.jpg` and root `main.jpg` are now unused.
-- [ ] Google Fonts loaded via CSS `@import`; consider `next/font` for performance.
-- [ ] No test setup exists; adding one needs a dependency decision.
+- [x] Fonts use `next/font`; tests use the Node built-in runner.
 - [ ] Replace project illustrations with real screenshots when available.
