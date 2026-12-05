@@ -76,7 +76,7 @@ export default function Home() {
           <p className="label mono reveal"><span>02</span> Work</p>
           <div className="work-head reveal">
             <h2 id="work-title">Selected <em>work</em> <sup className="mono">({String(projects.length).padStart(2, "0")})</sup></h2>
-            <p>Web products, applied AI and hackathon builds. Open a project for the details.</p>
+            <p>From an idea to something you can use. A collection of web products, applied AI and experiments.</p>
           </div>
           <WorkIndex />
         </section>

@@ -29,6 +29,7 @@
 - `new-design`: cobalt design with WebGL backdrop, PriceSenz "Now" section, six-project index, IEEE publication; tests, lint and build pass; checked at desktop and 390px widths.
 - LinkedIn (5 Dec): About rewritten around the PriceSenz role, a description added to the role, and the banner replaced with one rendered from the `new-design` light field; the previous About and banner are saved outside the repo in `cj/linkedin/`.
 - Vercel builds `new-design` as a preview at `portfolio-git-new-design-cj-4944.vercel.app` (behind Vercel login).
+- 5 Dec: added a gallery/index switch to `new-design`, with six direct project selectors, animated blueprint panels and previous/next controls. Overlaid, inactive/inert stories reserve a stable panel height. Verified all six selections, keyboard wrapping, index expansion, repository targets and 390px layout; lint, 10 tests and production build pass. Local production preview restored at `http://localhost:3100` (bound to `127.0.0.1`).
 
 ## Open Questions / What's Next
 
