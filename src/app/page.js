@@ -1,22 +1,122 @@
 import Image from "next/image";
-import LocalTime from "./local-time";
-import SignalEngine from "./signal-engine";
-import ProjectGallery from "./project-gallery";
-import ThemeSwitch from "./theme-switch";
 import Backdrop from "./backdrop";
+import HeroTitle from "./hero-title";
+import LocalTime from "./local-time";
+import WorkIndex from "./work-index";
+import ThemeSwitch from "./theme-switch";
+import { projects } from "../lib/projects.mjs";
+
+const layers = [
+  { name: "Interface", tools: "React · Next.js · TypeScript · Tailwind CSS" },
+  { name: "Services", tools: "Node.js · Express · Flask" },
+  { name: "Data", tools: "PostgreSQL · TypeORM" },
+  { name: "Intelligence", tools: "Python · OpenCV · LLMs · Stable Diffusion" },
+];
+
+const recognition = [
+  { year: "2026", title: "Published on IEEE Xplore", detail: "Identify.ai: AI-Assisted Caricature Designing for Suspect Identification · ICEI 2026, Pune" },
+  { year: "2025", title: "1st place, Python Programming", detail: "SAEINDIA Student Convention · SRM University, Chennai" },
+  { year: "2025", title: "1st place, EmergeX Project Expo", detail: "Identify.AI · VISAT Dhruva ’25" },
+  { year: "2025", title: "Galactic Problem Solver", detail: "NASA International Space Apps Challenge" },
+  { year: "2024", title: "1st place, BLITZKREIG Hackathon", detail: "Sacred Heart College, Kochi" },
+];
 
 export default function Home() {
-  return <>
-    <Backdrop />
-    <a className="skip-link" href="#main">Skip to content</a>
-    <header className="site-header"><a className="identity" href="#" aria-label="Thomas Paul CJ, home"><span className="monogram">tp<span>cj</span></span><span>Thomas Paul CJ<span className="identity-sub">Developer & curious human</span></span></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Let’s talk ↗</a></nav><div className="header-controls"><span className="header-time mono"><LocalTime /></span><ThemeSwitch /></div></header>
-    <main id="main">
-      <section className="hero wrap" aria-labelledby="hero-title"><div className="hero-copy"><p className="eyebrow mono"><span className="status-dot" /> Thomas Paul CJ / Kochi, India</p><h1 id="hero-title">Full stack.<br /><em>Full curiosity.</em></h1><p className="hero-intro">I build web products from the interface to the database. And explore what happens when a little intelligence meets a good idea.</p><a className="solid-link" href="#work">Discover my work <span aria-hidden="true">↓</span></a><div className="hero-role"><span className="mono">Currently</span><p>Software Engineer I <span>at PriceSenz</span></p></div></div><SignalEngine /><div className="hero-foot mono"><span>Web products. Applied AI. A little play.</span><span>Independent projects & experiments, 2024–2026</span></div></section>
-      <section className="work-section wrap" id="work" aria-labelledby="work-title"><div className="section-heading"><div><p className="eyebrow mono">The work</p><h2 id="work-title">Ideas made <em>real.</em></h2></div><p>Different questions. Different tools.<br />The same urge to build something useful.</p></div><ProjectGallery /></section>
-      <section className="practice-section" aria-labelledby="practice-title"><div className="wrap practice-grid"><div><p className="eyebrow mono">In practice</p><h2 id="practice-title">From interface<br />to <em>database.</em></h2><p className="practice-intro">I like knowing how the whole thing works. The interaction you touch, the API behind it, and the data that holds it together.</p><div className="current-role"><span className="status-dot" /><div><h3>Software Engineer I · PriceSenz</h3><p>Kochi · June 2026–present</p><p>Building web products across education and renewable energy with a team of engineers.</p></div></div></div><div className="capabilities"><div><span className="mono">The experience</span><h3>Interfaces with intent.</h3><p>React, Next.js, TypeScript & Tailwind CSS. Clear flows, responsive layouts, considered details.</p></div><div><span className="mono">The engine</span><h3>Systems that connect.</h3><p>Node.js, Express, PostgreSQL & TypeORM. APIs and data models that support the product.</p></div><div><span className="mono">The possibility</span><h3>Intelligence, applied.</h3><p>Python, machine learning & generative AI. Exploring where a model can make a useful difference.</p></div></div></div></section>
-      <section className="about-section wrap" id="about" aria-labelledby="about-title"><div className="portrait"><Image src="/profile.png" alt="Thomas Paul CJ in natural sunlight" width={900} height={685} sizes="(max-width: 760px) 90vw, 40vw" /><div className="portrait-caption mono"><span>Thomas Paul CJ</span><span>Kochi, Kerala</span></div></div><div className="about-copy"><p className="eyebrow mono">Behind the screen</p><h2 id="about-title">Still asking<br /><em>“what if?”</em></h2><p>I’m drawn to the moment an idea starts working. A gesture becomes a game control. A spreadsheet starts telling a story. A complicated workflow finally makes sense.</p><p>That curiosity took me through a B.Tech in Artificial Intelligence & Data Science at SJCET Palai, and into full stack engineering at PriceSenz. I’m still learning by making things.</p><a className="text-link" href="https://www.linkedin.com/in/thomaspaulcj/" target="_blank" rel="noopener noreferrer">More about my journey ↗</a></div></section>
-      <section className="recognition wrap" aria-labelledby="recognition-title"><div><p className="eyebrow mono">Along the way</p><h2 id="recognition-title">A few <em>milestones.</em></h2></div><div className="recognition-list">{[["Research publication","IEEE Xplore · ICEI","2026"],["First place · Identify.AI","EmergeX Project Expo","2025"],["First place · Python","SAE India","2025"],["Galactic Problem Solver","NASA Space Apps","2025"],["First place","BLITZKREIG","2024"]].map(([award,event,year])=><div key={event}><span>{award}</span><strong>{event}</strong><span className="mono">{year}</span></div>)}</div></section>
-    </main>
-    <footer id="contact"><div className="wrap"><div className="contact-top"><p className="eyebrow mono">Have a good problem?</p><span className="mono">Let’s figure it out together.</span></div><h2>Let’s make<br /><em>something useful.</em></h2><a className="contact-email" href="mailto:thomaspaulcj921@gmail.com">thomaspaulcj921@gmail.com <span aria-hidden="true">↗</span></a><div className="footer-bottom"><a className="footer-name" href="#">Thomas Paul CJ</a><div className="footer-socials"><a href="https://github.com/thomaspaulcj" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/thomaspaulcj/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div><span className="mono">Made with curiosity · © 2026</span></div></div></footer>
-  </>;
+  return (
+    <>
+      <a className="skip-link" href="#main">Skip to content</a>
+      <Backdrop />
+      <div className="progress" aria-hidden="true" />
+
+      <header className="site-header">
+        <a className="brand pill" href="#top">Thomas Paul CJ</a>
+        <nav className="pill" aria-label="Main navigation">
+          <a href="#now">Now</a>
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div className="header-controls"><p className="clock pill">Kochi <LocalTime /></p><ThemeSwitch /></div>
+      </header>
+
+      <main id="main">
+        <section className="hero" id="top">
+          <p className="hero-kicker mono">Thomas Paul CJ <span aria-hidden="true">/</span> Kochi, India</p>
+          <HeroTitle />
+          <div className="hero-foot">
+            <p className="hero-serif">Web applications, APIs and applied AI.</p>
+            <p className="hero-intro">I’m a Software Engineer I at PriceSenz. I work with React, Next.js, Node.js and PostgreSQL across the frontend and backend.</p>
+            <a className="now-chip pill mono" href="#now">Now: PriceSenz</a>
+          </div>
+        </section>
+
+        <section className="section" id="now" aria-labelledby="now-title">
+          <p className="label mono reveal"><span>01</span> Now</p>
+          <div className="now-grid">
+            <div className="now-copy reveal">
+              <h2 id="now-title">Software Engineer I at <a href="https://www.pricesenz.com/" target="_blank" rel="noopener noreferrer"><em>PriceSenz</em></a></h2>
+              <dl className="facts mono">
+                <div><dt>Role</dt><dd>Full stack, full-time</dd></div>
+                <div><dt>Since</dt><dd>June 2026</dd></div>
+                <div><dt>Where</dt><dd>Kochi, Kerala</dd></div>
+              </dl>
+              <p>Day to day I build web applications and the backend services behind them: React and Next.js on the front, Node.js and Express in the middle, PostgreSQL with TypeORM underneath.</p>
+            </div>
+            <div className="stack-wrap reveal">
+              <div className="stack" aria-hidden="true">
+                {layers.toReversed().map((layer, index) => <div className="plate" key={layer.name} style={{ "--i": index }}><span>{layer.name}</span></div>)}
+              </div>
+              <ol className="layers">
+                {layers.map((layer) => <li key={layer.name}><span className="layer-name mono">{layer.name}</span><span>{layer.tools}</span></li>)}
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <section className="section" id="work" aria-labelledby="work-title">
+          <p className="label mono reveal"><span>02</span> Work</p>
+          <div className="work-head reveal">
+            <h2 id="work-title">Selected <em>work</em> <sup className="mono">({String(projects.length).padStart(2, "0")})</sup></h2>
+            <p>Personal and collaborative projects in web development, machine learning and computer vision.</p>
+          </div>
+          <WorkIndex />
+        </section>
+
+        <section className="section" id="about" aria-labelledby="about-title">
+          <p className="label mono reveal"><span>03</span> About</p>
+          <div className="about-grid">
+            <div className="portrait reveal"><Image src="/profile.png" alt="Thomas Paul CJ" fill sizes="(max-width: 860px) 90vw, 32vw" /></div>
+            <div className="about-copy reveal">
+              <h2 id="about-title">Full stack developer.<br /><em>Based in Kochi.</em></h2>
+              <p>I’m Thomas Paul CJ, a full stack developer from Kerala, India. My work runs the whole way through a product: the screen someone uses, the API behind it and the database underneath.</p>
+              <p>I studied Artificial Intelligence and Data Science at SJCET Palai and graduated in 2026. My projects include computer vision, generative models and data analysis tools.</p>
+              <a className="text-link" href="https://www.linkedin.com/in/thomaspaulcj/" target="_blank" rel="noopener noreferrer">More on LinkedIn</a>
+            </div>
+          </div>
+        </section>
+
+        <section className="section" aria-labelledby="recognition-title">
+          <p className="label mono reveal"><span>04</span> Recognition</p>
+          <h2 className="reveal" id="recognition-title">Along <em>the way</em></h2>
+          <ol className="honours">
+            {recognition.map((item) => <li className="reveal" key={item.title}><span className="mono">{item.year}</span><span className="honour-title">{item.title}</span><span className="honour-detail">{item.detail}</span></li>)}
+          </ol>
+        </section>
+
+        <section className="section contact" id="contact" aria-labelledby="contact-title">
+          <p className="label mono reveal"><span>05</span> Contact</p>
+          <h2 className="reveal" id="contact-title">Get in<br />touch.</h2>
+          <a className="mail reveal" href="mailto:thomaspaulcj921@gmail.com">thomaspaulcj921@gmail.com</a>
+        </section>
+      </main>
+
+      <footer className="site-footer mono">
+        <span>© Thomas Paul CJ</span>
+        <span>Kochi <LocalTime /></span>
+        <a href="https://github.com/thomaspaulcj" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/thomaspaulcj/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top">Back to top</a>
+      </footer>
+    </>
+  );
 }

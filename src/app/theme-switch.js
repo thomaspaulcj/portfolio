@@ -30,5 +30,5 @@ export default function ThemeSwitch() {
     document.documentElement.dataset.theme = next;
     window.dispatchEvent(new Event("portfolio-theme"));
   };
-  return <button className="theme-switch" type="button" onClick={toggle} aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}><span aria-hidden="true">{theme === "dark" ? "☀" : "☾"}</span><span>{theme === "dark" ? "Light" : "Dark"}</span></button>;
+  return <button className="theme-switch pill" type="button" onClick={toggle} aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}>{theme === "dark" ? "Light mode" : "Dark mode"}</button>;
 }

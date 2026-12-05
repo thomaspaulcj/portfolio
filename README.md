@@ -17,10 +17,10 @@ Open the local address printed by Next.js. Run `npm run build` for a production 
 
 - `src/app/page.js`: page sections, current role, recognition, and links
 - `src/lib/projects.mjs`: project list shown in the work section
-- `src/app/project-gallery.js`: featured projects, accessible detail dialogs, and project archive
+- `src/app/work-index.js`: six-project gallery, selectors, and expandable index
 - `src/app/figures.js`: blueprint drawings for each project
 - `src/app/backdrop.js`: WebGL light field behind the page
-- `src/app/signal-engine.js`: interactive canvas sculpture with three shapes
+- `src/app/hero-title.js`: pointer-responsive hero typography
 - `src/app/theme-switch.js`: light/dark switch, system preference, and saved visitor choice
 - `src/app/local-time.js`: Kochi clock
 - `src/app/globals.css`: layout, colors, responsive styles, and motion

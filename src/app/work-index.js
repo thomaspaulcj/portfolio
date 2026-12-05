@@ -13,7 +13,7 @@ export default function WorkIndex() {
   return (
     <div className="work">
       <div className="work-toolbar">
-        <p className="mono">Ideas, made tangible.</p>
+        <p className="mono">Projects</p>
         <div className="view-switch pill" role="group" aria-label="Project view">
           {["gallery", "index"].map((mode) => (
             <button key={mode} type="button" aria-pressed={view === mode} onClick={() => setView(mode)}>
@@ -36,7 +36,7 @@ function ProjectDetails({ project }) {
       <p className="project-links">
         {project.links.map((link) => (
           <a className="text-link" key={link.href} href={link.href} target="_blank" rel="noopener noreferrer">
-            {link.label} <span aria-hidden="true">↗</span>
+            {link.label}
           </a>
         ))}
       </p>
@@ -61,7 +61,7 @@ function ProjectGallery() {
             aria-pressed={selected === index}
             onClick={() => setSelected(index)}
           >
-            <span className="mono">{numberOf(index)}<span aria-hidden="true">↗</span></span>
+            <span className="mono">{numberOf(index)}</span>
             <span>{item.name}</span>
           </button>
         ))}
@@ -73,14 +73,14 @@ function ProjectGallery() {
           <div className="gallery-blueprint figure">
             <ProjectFigure id={project.id} number={numberOf(selected)} caption={project.caption} />
           </div>
-          <p className="gallery-art-caption mono">{project.caption}<span>↗</span></p>
+          <p className="gallery-art-caption mono">{project.caption}</p>
         </div>
         <div className="gallery-copy">
           <div className="gallery-copy-top">
             <span className="mono">{project.kind}</span>
             <div className="gallery-controls">
-              <button className="gallery-arrow" type="button" aria-label="Previous project" onClick={() => move(-1)}>←</button>
-              <button className="gallery-arrow" type="button" aria-label="Next project" onClick={() => move(1)}>→</button>
+              <button className="gallery-arrow" type="button" aria-label="Previous project" onClick={() => move(-1)}>Previous</button>
+              <button className="gallery-arrow" type="button" aria-label="Next project" onClick={() => move(1)}>Next</button>
             </div>
           </div>
           <div className="gallery-stories">

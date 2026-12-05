@@ -24,7 +24,6 @@ export default function HeroTitle() {
       <span className="line">
         <span style={{ "--d": 1 }}>
           developer
-          <svg className="title-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 7v12H7" /></svg>
         </span>
       </span>
     </h1>

@@ -40,3 +40,7 @@
 - [ ] `public/portrait.jpg` and root `main.jpg` are now unused.
 - [x] Fonts use `next/font`; tests use the Node built-in runner.
 - [ ] Replace project illustrations with real screenshots when available.
+
+## Latest revision — 5 Dec 2026
+
+Thomas preferred the previous cobalt portfolio over the editorial redesign. Restored its full stack developer hero, WebGL field, stack visualization, six-project gallery/index, biography and recognition. Retained an accessible text-only light/dark switch with saved preference and system default. Removed decorative arrow symbols, the sun/moon icon and generic taglines from the active page. Employer project names remain private. Build, lint and all 10 existing tests pass; checked desktop/mobile, theme persistence, gallery selection and index expansion with no console errors or mobile horizontal overflow. Production branch updated at Thomas's request. Earlier combined-layout notes above are historical.
